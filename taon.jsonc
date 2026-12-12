@@ -37,6 +37,8 @@
     "@taon-dev/baseline",
     "@taon-dev/manager",
     "@taon-dev/docs",
+    "@taon-dev/messenger",
+    "@taon-dev/client-projects",
     "vpn-split",
     "baseline-docs",
     "@taon-dev/testbench",
